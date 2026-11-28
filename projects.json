@@ -8,38 +8,32 @@
     {
       "id": "cornershop",
       "repository": "bug-detective-project/cornershop",
-      "minAppVersion": "1.2.0",
-      "hidden": true
+      "minAppVersion": "1.2.0"
     },
     {
       "id": "habitloop",
       "repository": "bug-detective-project/habitloop",
-      "minAppVersion": "1.1.0",
-      "hidden": true
+      "minAppVersion": "1.1.0"
     },
     {
       "id": "clinicbook",
       "repository": "bug-detective-project/clinicbook",
-      "minAppVersion": "1.1.0",
-      "hidden": true
+      "minAppVersion": "1.1.0"
     },
     {
       "id": "recipebox",
       "repository": "bug-detective-project/recipebox",
-      "minAppVersion": "1.2.0",
-      "hidden": true
+      "minAppVersion": "1.2.0"
     },
     {
       "id": "librarydesk",
       "repository": "bug-detective-project/librarydesk",
-      "minAppVersion": "1.3.0",
-      "hidden": true
+      "minAppVersion": "1.3.0"
     },
     {
       "id": "cartworks",
       "repository": "bug-detective-project/cartworks",
-      "minAppVersion": "1.4.0",
-      "hidden": true
+      "minAppVersion": "1.4.0"
     }
   ]
 }
