@@ -34,6 +34,11 @@
       "id": "cartworks",
       "repository": "bug-detective-project/cartworks",
       "minAppVersion": "1.4.0"
+    },
+    {
+      "id": "gymdesk",
+      "repository": "bug-detective-project/gymdesk",
+      "minAppVersion": "1.4.0"
     }
   ]
 }
