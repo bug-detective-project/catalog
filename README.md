@@ -203,7 +203,7 @@ because players extract the packages on their disk.
 
 It also holds the project policy (`policy.ts`), applied by `bd validate` to every publication:
 the VS Code extensions a project may recommend (`ALLOWED_VSCODE_EXTENSIONS`: ESLint, Prettier,
-Vitest and, for looking at the data of a project's services, SQLTools with its PostgreSQL and MySQL drivers; UI extensions run on the player's PC, outside the workspace), the files allowed in
+Vitest, Tailwind CSS IntelliSense for a project styled with Tailwind and, for looking at the data of a project's services, SQLTools with its PostgreSQL and MySQL drivers; UI extensions run on the player's PC, outside the workspace), the files allowed in
 `.vscode/` (`settings.json`, `extensions.json`, `launch.json`), checked on `main` and on every
 ticket branch, and the commands a ticket, hint, solution, review or story text must never ask the
 player to run (`DANGEROUS_TEXT_PATTERNS`: downloads piped into a shell, PowerShell, `cmd /c`,

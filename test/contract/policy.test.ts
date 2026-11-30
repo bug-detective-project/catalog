@@ -76,6 +76,10 @@ describe('vscodeProblems', () => {
     expect(vscodeProblems([extensions(['mtxr.sqltools-driver-mssql'])])).toHaveLength(1);
   });
 
+  it('allows the class completion of Tailwind CSS, for a project styled with it', () => {
+    expect(vscodeProblems([extensions(['bradlc.vscode-tailwindcss'])])).toEqual([]);
+  });
+
   it('refuses an extension outside the list and says where the list lives', () => {
     const problems = vscodeProblems([extensions(['dbaeumer.vscode-eslint', 'evil.helper'])]);
     expect(problems).toHaveLength(1);
