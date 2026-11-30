@@ -16,6 +16,8 @@ export const ALLOWED_VSCODE_EXTENSIONS: readonly string[] = [
   'mtxr.sqltools',
   'mtxr.sqltools-driver-pg',
   'mtxr.sqltools-driver-mysql',
+  // Class completion and hover for Tailwind CSS (MIT), for a project styled with it.
+  'bradlc.vscode-tailwindcss',
 ];
 
 /** Files a project may ship in .vscode/. */
