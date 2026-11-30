@@ -39,6 +39,11 @@
       "id": "gymdesk",
       "repository": "bug-detective-project/gymdesk",
       "minAppVersion": "1.4.0"
+    },
+    {
+      "id": "pulseboard",
+      "repository": "bug-detective-project/pulseboard",
+      "minAppVersion": "1.4.0"
     }
   ]
 }
